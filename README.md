@@ -4,19 +4,25 @@
 
 *Simplified illustration in English. The real screens are in French, and shown [below](#what-it-looks-like).*
 
-An Airtable workspace that runs a job search from the first look at a role to the final answer. It connects job openings, target companies, LinkedIn outreach and a tailored CV for each role.
+**Your whole job search in one place.** Roles, applications, LinkedIn contacts, CVs and follow-ups are often scattered. Career Cockpit connects them in Airtable and shows you each day what to do first.
+
+- **You know what to do today.** One page brings together the roles to review, the follow-ups to send and the overdue actions.
+- **You follow every application.** From the first look at a role to the final answer, each stage is visible, with the next action and its date.
+- **You contact the right people.** Recruiter, HR, future manager or CEO: each contact is linked to their company, and you see whether you have already applied there.
+- **You tailor each application.** Once connected, ChatGPT or Claude drafts the CV introduction and the letter from your CV and the job ad. You review them, then you send.
+- **You improve every week.** A weekly review brings together your figures, what worked and what to change.
 
 **Everything shown here is invented.** Companies, people, dates and messages come from a demo base built for this page. My real data stays private.
 
-> **En français.** Career Cockpit est un outil Airtable qui pilote une recherche d'emploi, de l'offre repérée à la réponse finale.
-> - **Offres** : 9 étapes, un score d'intérêt et une prochaine action pour chaque offre.
-> - **CV personnalisés** : Airtable signale l'offre à traiter, ChatGPT rédige l'introduction du CV et la lettre à partir de votre vrai CV, vous relisez.
-> - **LinkedIn** : invitations, messages et relances, reliés aux sociétés ciblées.
-> - **Ciblage** : secteur, postes, zone, taille des sociétés et personnes à contacter, réglés dans une seule table.
-> - **Alertes** : action en retard, relance due, offre sans prochaine action.
-> - **IA** : elle recherche et prépare les textes. Je relis, je corrige et j'envoie.
-> - **Bilan** : les chiffres de la semaine et ce qu'il faut ajuster.
-> - **À votre façon** : quatre étapes pour l'installer, puis vous ajoutez les options, les champs et les tables que vous voulez.
+> **En français : toute votre recherche d'emploi au même endroit.** Offres, candidatures, contacts LinkedIn, CV et relances sont souvent éparpillés. Career Cockpit les relie dans Airtable et vous montre chaque jour quoi faire en premier.
+> - **Vous savez quoi faire aujourd'hui.** Une page rassemble les offres à étudier, les relances à envoyer et les actions en retard.
+> - **Vous suivez chaque candidature.** De l'offre repérée à la réponse finale, chaque étape est visible, avec la prochaine action et sa date.
+> - **Vous contactez les bonnes personnes.** Recruteur, RH, futur manager ou CEO : chaque contact est relié à sa société, et vous voyez si vous y avez déjà postulé.
+> - **Vous adaptez chaque candidature.** Une fois connecté, ChatGPT ou Claude prépare l'introduction du CV et la lettre à partir de votre CV et de l'offre. Vous relisez, puis vous envoyez.
+> - **Vous progressez chaque semaine.** Un bilan hebdomadaire réunit vos chiffres, ce qui a marché et ce qu'il faut changer.
+> - **Vous l'adaptez librement.** Quatre étapes pour l'installer, puis vous ajoutez les options, les champs et les tables que vous voulez.
+>
+> Je l'utilise pour ma propre recherche : 2 entretiens obtenus en moins de 3 semaines.
 >
 > **[Voir la démo et la copier dans votre compte Airtable](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)**
 
