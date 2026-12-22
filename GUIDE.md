@@ -155,7 +155,7 @@ Keep only the lines you agree with, and copy them into the CV you send for this 
 - **Two kinds of role?** Add a second CV to Mon CV.
 - **Try it with the samples.** In a fresh copy, two sample roles show À produire. Exemple Data has its tasks filled in, so it should receive an introduction and a letter. Exemple Logistique has none, so it should stay marked “À compléter”.
 - **Run it every day.** ChatGPT offers [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt). You can use the same prompt there, if your plan lets a task write to Airtable without asking you. Roles that already have an introduction are skipped, so running it twice creates no duplicates.
-- **Plans.** Airtable says the app works on [all ChatGPT and Airtable plans](https://airtable.com/chatgpt). Claude can do the same work with its own Airtable connector and the same prompt.
+- **Plans.** Airtable says the app works on [all ChatGPT plans](https://airtable.com/chatgpt). Claude can do the same work with its own Airtable connector and the same prompt.
 
 The trigger, the introduction rules and the way missing information is reported are the ones in my own bases, reworded without private details. My bases hold no written rule for letters, so this one was deduced from the structure of the letters they contain. No sentence was copied. Keeping missing information out of the letter was added for this package.
 
