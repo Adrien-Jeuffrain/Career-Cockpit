@@ -10,6 +10,8 @@ An Airtable workspace that runs a job search from the first look at a role to th
 > - **Alertes** : action en retard, relance due, offre sans prochaine action.
 > - **IA** : elle recherche et prépare les textes. Je relis, je corrige et j'envoie.
 > - **Bilan** : les chiffres de la semaine et ce qu'il faut ajuster.
+>
+> **[Voir la démo et la copier dans votre compte Airtable](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)**
 
 ## What it looks like
 
@@ -71,7 +73,7 @@ I have used it since December 2026 for two searches: AI and tech sales, and crea
 
 ## Install and use it
 
-The [guide](GUIDE.md) rebuilds the base in your own Airtable workspace from the sample files, then explains daily use.
+**[Open the demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)** to explore it, or click **Copy base** there to get your own copy with its three pages. The [guide](GUIDE.md) covers setup and daily use.
 
 ## Glossary
 
