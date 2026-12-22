@@ -1,0 +1,14 @@
+Entreprise,Poste,Société,Lien,Statut,Score,Ajoutée le,Postulé le,Relancé le,Prochaine action,Date prochaine action,CV personnalisé — fichier,Archivée
+Exemple Data,Business Developer,Exemple Data,https://example.com/offres/1,À qualifier,82,2026-12-22,,,Rédiger l'intro du CV,2026-12-23,,
+Exemple Logistique,Account Executive,Exemple Logistique,https://example.com/offres/2,À qualifier,64,2026-12-21,,,,,,
+Exemple Robotique,Business Developer,Exemple Robotique,https://example.com/offres/3,À postuler,90,2026-12-19,,,Relire le CV et envoyer la candidature,2026-12-22,CV - Exemple Robotique.pdf,
+Exemple Énergie,Responsable partenariats,Exemple Énergie,https://example.com/offres/4,À postuler,77,2026-12-15,,,Envoyer la candidature,2026-12-20,CV - Exemple Énergie.pdf,
+Exemple Formation,Account Executive,Exemple Formation,https://example.com/offres/5,Postulé,80,2026-12-11,2026-12-14,,Attendre la réponse,2027-01-04,CV - Exemple Formation.pdf,
+Exemple Data,Account Manager,Exemple Data,https://example.com/offres/6,Postulé,75,2026-12-01,2026-12-02,,Envoyer la relance,2026-12-22,CV - Exemple Data.pdf,
+Exemple Mobilité,Business Developer,Exemple Mobilité,https://example.com/offres/7,Postulé,71,2026-11-27,2026-11-30,2026-12-21,Attendre le retour après relance,2026-12-28,CV - Exemple Mobilité.pdf,
+Exemple Robotique,Responsable grands comptes,Exemple Robotique,https://example.com/offres/8,Entretien en cours,88,2026-12-03,2026-12-05,,Préparer le premier entretien,2026-12-23,CV - Exemple Robotique GC.pdf,
+Exemple Énergie,Business Developer,Exemple Énergie,https://example.com/offres/9,Proposition,86,2026-11-24,2026-11-26,,Comparer la proposition et répondre,2026-12-24,CV - Exemple Énergie BD.pdf,
+Exemple Formation,Responsable commercial,Exemple Formation,https://example.com/offres/10,Embauché,92,2026-11-16,2026-11-18,,Préparer la prise de poste,,CV - Exemple Formation RC.pdf,
+Exemple Studio,Account Executive,Exemple Studio,https://example.com/offres/11,Refus,60,2026-12-04,2026-12-07,,,,,checked
+Exemple Studio,Business Developer,Exemple Studio,https://example.com/offres/12,Sans réponse (clos),66,2026-11-18,2026-11-20,,,,,checked
+Exemple Data,Directeur régional,Exemple Data,https://example.com/offres/13,Écartée,35,2026-12-10,,,,,,checked

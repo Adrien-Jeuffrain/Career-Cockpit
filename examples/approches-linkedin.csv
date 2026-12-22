@@ -1,0 +1,10 @@
+Personne,Poste de la personne,Rôle,Société,Statut,Invité le,Connecté le,Message envoyé le,Relance prévue le,Message après acceptation
+Camille Exemple,Chargée de recrutement,Recrutement,Exemple Data,À inviter,,,,,
+Noa Exemple,Head of Sales,Futur manager,Exemple Logistique,À inviter,,,,,
+Sacha Exemple,Talent Manager,Recrutement,Exemple Formation,Invité,2026-12-21,,,,
+Alix Exemple,Directrice commerciale,Futur manager,Exemple Robotique,Connecté,2026-12-17,2026-12-21,,,"Bonjour Alix, merci pour la connexion. Je m'intéresse à la façon dont vos clients adoptent l'outil. Seriez-vous d'accord pour un court échange ?"
+Charlie Exemple,Fondateur,Fondateur,Exemple Data,Message envoyé,2026-12-09,2026-12-11,2026-12-14,2026-12-21,"Bonjour Charlie, merci pour la connexion. Comment vos premiers clients vous ont-ils trouvé ?"
+Lou Exemple,Responsable RH,Recrutement,Exemple Mobilité,Message envoyé,2026-12-15,2026-12-17,2026-12-18,2026-12-28,"Bonjour Lou, merci pour la connexion. J'ai candidaté chez vous et je serais ravi d'en parler."
+Eden Exemple,Responsable du recrutement,Recrutement,Exemple Robotique,Réponse,2026-12-06,2026-12-08,2026-12-09,,"Bonjour Eden, merci pour la connexion. J'ai candidaté chez vous et je serais ravi d'échanger."
+Maë Exemple,Account Executive,Pair,Exemple Énergie,Relancé,2026-12-01,2026-12-03,2026-12-04,2026-12-11,"Bonjour Maë, merci pour la connexion. Qu'est-ce qui vous plaît le plus dans votre poste ?"
+Robin Exemple,Fondatrice,Fondateur,Exemple Studio,Clos,2026-11-23,,,,
