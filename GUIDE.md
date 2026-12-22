@@ -23,7 +23,7 @@ The Today page also shows a line saying that the data is fictional. Edit or dele
 
 ### 3. Optional automations
 
-I use these three in my working bases. Create them in **Automations**, then turn them on.
+I set up these three in my working bases. Create them in **Automations**, then turn them on. Airtable plans limit the number of runs per month. When I reach that limit, ChatGPT applies the same rules on request.
 
 | Automation | Trigger | Action |
 | --- | --- | --- |
@@ -48,6 +48,7 @@ Open **Paramètres** and replace each example with your own rule. This is what y
 | Invitations par semaine, Candidatures par semaine | Your weekly pace |
 | Délai avant relance, Délai avant relance LinkedIn | When to follow up |
 | Ton des messages, Source des faits | How drafts are written |
+| Qui prépare les candidatures, Introduction du CV | When a tailored CV is requested, who does what, and how the introduction is written |
 
 A rule applies when its **Statut** is Validé. Leave it on À valider while you are still deciding. These rows guide you and the assistant. They do not change the formulas: the 14 working days after an application are set in the **Relance prévue le** formula in Offres.
 
@@ -113,7 +114,7 @@ Travaille dans ma base Airtable « NOM DE MA BASE ».
 3. Pour chaque offre, lis l'annonce (champ Lien), le champ « Pourquoi / vigilance », la société liée et le texte complet du CV de référence lié.
 4. S'il manque les missions du poste ou le CV de référence, n'écris ni introduction ni lettre. Écris « À compléter : » et l'information manquante dans « Suivi des documents », puis passe à l'offre suivante.
 5. Sinon, remplis ces trois champs :
-   - « Intro CV personnalisée » : 3 ou 4 phrases, 600 caractères au maximum, à la première personne. Choisis une ou deux expériences utiles pour ce poste. Termine par ce que je veux apporter à cette société.
+   - « Intro CV personnalisée » : applique la règle « Introduction du CV » de Paramètres. 3 ou 4 phrases naturelles, à la première personne, 600 caractères au maximum. Mets en avant une ou deux expériences qui font écho au produit ou aux clients de la société, avec un exemple concret relié au poste. Tourne la dernière phrase vers la société.
    - « Lettre de motivation » : 150 mots au maximum. Pars du besoin de la société, donne une preuve tirée du CV, puis propose un échange.
    - « Suivi des documents » : « À relire : introduction et lettre », puis les faits du CV que tu as utilisés.
 6. Utilise uniquement les faits et les chiffres du CV lié, sans les arrondir ni les embellir. Si le poste demande une compétence absente du CV, signale-le dans « Suivi des documents ». Ne parle pas de salaire.
@@ -121,7 +122,9 @@ Travaille dans ma base Airtable « NOM DE MA BASE ».
 8. Termine par une courte liste : les offres traitées, et celles à compléter avec la raison.
 ```
 
-This version was written for this package from the rules I use. It is not a copy of my private setup.
+The trigger, the introduction rules and the way missing information is reported are the ones in my own bases, reworded without private details. The letter length and structure were written for this package.
+
+To change how the introduction is written, edit **Introduction du CV** in Paramètres and the matching line in the prompt.
 
 ### 4. Review and finish
 
@@ -147,6 +150,7 @@ This version was written for this package from the rules I use. It is not a copy
 **When you apply**
 1. Move the card to **Postulé** and fill in **Postulé le**, unless the automation does it.
 2. Update the next action. The follow-up date is calculated for you.
+3. Move the PDF to a folder for sent CVs, so you know which version each company received.
 
 **When you contact someone**
 1. Add the person to Approches LinkedIn and link their company.

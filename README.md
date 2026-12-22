@@ -78,7 +78,7 @@ The [guide](GUIDE.md#part-3-tailor-a-cv-with-chatgpt) has the prompt to paste an
 5. **Followed up.** When a date is reached, the role or contact appears on the Today page.
 6. **Closed.** Offer, hire, rejection, or no reply after four weeks.
 
-In my working bases, Airtable automations date an application when it is marked as sent, close it after four weeks without a reply and archive closed roles. The demo base leaves these automations out.
+In my working bases, Airtable automations date an application when it is marked as sent, close it after four weeks without a reply and archive closed roles. When the monthly run limit is reached, ChatGPT applies the same rules by hand. The demo base leaves these automations out.
 
 ## Structure
 
@@ -89,7 +89,7 @@ In my working bases, Airtable automations date an application when it is marked 
 | Sociétés ciblées | Product, size, news and reason for interest | Offres, Approches LinkedIn |
 | Mon CV | Reference CVs, the only source of facts | Offres |
 | Bilan hebdo | Weekly applications, replies, interviews and acceptance rate | |
-| Paramètres | Targeting: sector, roles, company size, who to contact, and writing rules | Read by the assistants |
+| Paramètres | Targeting: sector, roles, company size, who to contact, who prepares applications, and writing rules | Read by the assistants |
 
 Target companies sit in the middle. This is what lets a contact show “already applied” without typing it twice. The guide explains [how to set your targeting](GUIDE.md#part-2-set-up-your-search) and follows [one company through every table](GUIDE.md#one-company-through-every-table).
 

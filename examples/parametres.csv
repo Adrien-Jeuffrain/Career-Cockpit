@@ -13,3 +13,5 @@ Contacts par société,Exemple : 3 au maximum,LinkedIn,Validé
 Ordre des sociétés,"Exemple : d'abord celles où j'ai postulé, puis celles où je vais postuler, puis les autres",LinkedIn,Validé
 Invitations par semaine,Exemple : 10,Objectifs,Validé
 Délai avant relance LinkedIn,Exemple : 5 jours ouvrés après le message,LinkedIn,Validé
+Qui prépare les candidatures,"Une offre À qualifier, non archivée et sans CV enregistré déclenche la demande. ChatGPT rédige l'introduction et la lettre. S'il manque une information, il l'écrit dans Suivi des documents. Je relis et j'envoie.",Candidatures,Validé
+Introduction du CV,"3 ou 4 phrases naturelles, à la première personne, 600 caractères au maximum. Un exemple concret du CV, relié au poste et au produit ou aux clients de la société. Dernière phrase tournée vers la société. Chiffres du CV permis, jamais arrondis ni gonflés. Pas de salaire.",Candidatures,Validé
