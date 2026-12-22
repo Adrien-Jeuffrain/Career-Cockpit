@@ -48,7 +48,7 @@ Open **Paramètres** and replace each example with your own rule. This is what y
 | Invitations par semaine, Candidatures par semaine | Your weekly pace |
 | Délai avant relance, Délai avant relance LinkedIn | When to follow up |
 | Ton des messages, Source des faits | How drafts are written |
-| Qui prépare les candidatures, Introduction du CV | When a tailored CV is requested, who does what, and how the introduction is written |
+| Qui prépare les candidatures, Introduction du CV, Lettre de motivation | When a tailored CV is requested, who does what, and how the introduction and the letter are written |
 
 A rule applies when its **Statut** is Validé. Leave it on À valider while you are still deciding. These rows guide you and the assistant. They do not change the formulas: the 14 working days after an application are set in the **Relance prévue le** formula in Offres.
 
@@ -115,16 +115,16 @@ Travaille dans ma base Airtable « NOM DE MA BASE ».
 4. S'il manque les missions du poste ou le CV de référence, n'écris ni introduction ni lettre. Écris « À compléter : » et l'information manquante dans « Suivi des documents », puis passe à l'offre suivante.
 5. Sinon, remplis ces trois champs :
    - « Intro CV personnalisée » : applique la règle « Introduction du CV » de Paramètres. 3 ou 4 phrases naturelles, à la première personne, 600 caractères au maximum. Mets en avant une ou deux expériences qui font écho au produit ou aux clients de la société, avec un exemple concret relié au poste. Tourne la dernière phrase vers la société.
-   - « Lettre de motivation » : 150 mots au maximum. Pars du besoin de la société, donne une preuve tirée du CV, puis propose un échange.
+   - « Lettre de motivation » : applique la règle « Lettre de motivation » de Paramètres. 200 mots au maximum. Objet avec le poste, « Madame, Monsieur, », puis trois courts paragraphes : une expérience du CV proche du poste, avec ses chiffres ; ce qu'elle apporte au poste et à la société ; une proposition d'échange. Termine par « Cordialement, » et le nom du CV.
    - « Suivi des documents » : « À relire : introduction et lettre », puis les faits du CV que tu as utilisés.
-6. Utilise uniquement les faits et les chiffres du CV lié, sans les arrondir ni les embellir. Si le poste demande une compétence absente du CV, signale-le dans « Suivi des documents ». Ne parle pas de salaire.
+6. Utilise uniquement les faits et les chiffres du CV lié, sans les arrondir ni les embellir. Si le poste demande une compétence absente du CV, ou si l'annonce est incomplète, signale-le dans « Suivi des documents », jamais dans la lettre. Ne parle pas de salaire.
 7. Ne modifie aucun autre champ. Ne change pas le statut, n'inscris pas de nom de fichier et n'envoie rien.
 8. Termine par une courte liste : les offres traitées, et celles à compléter avec la raison.
 ```
 
-The trigger, the introduction rules and the way missing information is reported are the ones in my own bases, reworded without private details. The letter length and structure were written for this package.
+The trigger, the introduction rules and the way missing information is reported are the ones in my own bases, reworded without private details. My bases hold no written rule for letters, so this one was deduced from the structure of the letters they contain. No sentence was copied. Keeping missing information out of the letter was added for this package.
 
-To change how the introduction is written, edit **Introduction du CV** in Paramètres and the matching line in the prompt.
+To change how the introduction or the letter is written, edit **Introduction du CV** or **Lettre de motivation** in Paramètres and the matching line in the prompt.
 
 ### 4. Review and finish
 
