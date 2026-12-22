@@ -1,5 +1,9 @@
 # Career Cockpit
 
+![Career Cockpit, an Airtable workspace to track applications, outreach and follow-ups](assets/career-cockpit-cover.png)
+
+*Simplified illustration in English. The real screens are in French, and shown [below](#what-it-looks-like).*
+
 An Airtable workspace that runs a job search from the first look at a role to the final answer. It connects job openings, target companies, LinkedIn outreach and a tailored CV for each role.
 
 **Everything shown here is invented.** Companies, people, dates and messages come from a demo base built for this page. My real data stays private.
@@ -12,6 +16,7 @@ An Airtable workspace that runs a job search from the first look at a role to th
 > - **Alertes** : action en retard, relance due, offre sans prochaine action.
 > - **IA** : elle recherche et prépare les textes. Je relis, je corrige et j'envoie.
 > - **Bilan** : les chiffres de la semaine et ce qu'il faut ajuster.
+> - **À votre façon** : quatre étapes pour l'installer, puis vous ajoutez les options, les champs et les tables que vous voulez.
 >
 > **[Voir la démo et la copier dans votre compte Airtable](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)**
 
@@ -25,7 +30,7 @@ The interface is in French because I use it in French. See the [glossary](#gloss
 
 **LinkedIn outreach (Approches LinkedIn).** Recruiters, HR, future managers, CEOs and peers, each linked to a target company.
 
-![Table of 16 LinkedIn contacts with job title, role, company, stage, messages and dates](assets/linkedin-table.png)
+![Table of 22 LinkedIn contacts with job title, role, company, stage, messages and dates](assets/linkedin-table.png)
 
 **My CV (Mon CV).** The reference CVs, and the roles that use each one. They are the only source of facts for the drafts.
 
@@ -35,7 +40,7 @@ The interface is in French because I use it in French. See the [glossary](#gloss
 
 ![Dashboard with three counters and the list of applications with their stage and alert](assets/today-applications.png)
 
-![LinkedIn messages and follow-ups to send today](assets/today-linkedin.png)
+![Eight LinkedIn messages and follow-ups to send, four counters and the people to invite](assets/today-linkedin.png)
 
 **Application pipeline.** At least one example at each of the nine stages.
 
@@ -67,7 +72,7 @@ One PDF per role, named after the candidate and the company. The same name goes 
 
 *Illustration made for this page, with the invented names of the demo. It is not a screenshot of my files.*
 
-The [guide](GUIDE.md#part-3-tailor-a-cv-with-chatgpt) has the prompt to paste and the steps to reproduce it. In my own setup, a scheduled program on my Mac also places the introduction in my CV layout and saves the PDF. It is tied to my files, so it is not included. Here, you paste the introduction into your own CV.
+The [guide](GUIDE.md#option-b-tailor-a-cv-with-chatgpt) has the prompt to paste and the steps to reproduce it. In my own setup, a scheduled program on my Mac also places the introduction in my CV layout and saves the PDF. It is tied to my files, so it is not included. Here, you paste the introduction into your own CV.
 
 ## How a role moves through it
 
@@ -91,7 +96,7 @@ In my working bases, Airtable automations date an application when it is marked 
 | Bilan hebdo | Weekly applications, replies, interviews and acceptance rate | |
 | Paramètres | Targeting: sector, roles, company size, who to contact, who prepares applications, and writing rules | Read by the assistants |
 
-Target companies sit in the middle. This is what lets a contact show “already applied” without typing it twice. The guide explains [how to set your targeting](GUIDE.md#part-2-set-up-your-search) and follows [one company through every table](GUIDE.md#one-company-through-every-table).
+Target companies sit in the middle. This is what lets a contact show “already applied” without typing it twice. The guide explains [how to set your targeting](GUIDE.md#option-a-targeting-and-linkedin) and follows [one company through every table](GUIDE.md#one-company-through-every-table).
 
 My working bases keep one reference CV per search. The demo holds two, to show how a role picks the right one.
 
@@ -114,7 +119,7 @@ I have used it since December 2026 for two searches: AI and tech sales, and crea
 
 ## Install and use it
 
-**[Open the demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)** to explore it, or click **Copy base** there to get your own copy with its three pages. The [guide](GUIDE.md) covers setup, targeting, tailored CVs and daily use.
+**[Open the demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)** to explore it, or click **Copy base** there to get your own copy with its three pages. The [guide](GUIDE.md) takes four steps. Targeting, tailored CVs and automations are options you add when you want them, and you can extend the base with your own tables, fields and pages.
 
 ## Glossary
 

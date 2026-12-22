@@ -26,6 +26,8 @@ Airtable guesses the types during the import and gets some wrong. Double-click a
 | Offres | Statut, Statut de l'annonce, Source, Responsable | Single select |
 | Offres | Score | Number |
 | Offres | Lien | URL |
+| Approches LinkedIn | Lien du profil | URL |
+| Approches LinkedIn | ★ Prioritaire | Checkbox, to add yourself because it is not in the file |
 | Offres | Archivée | Checkbox (imported as a select) |
 | Offres | Poste | Single line text (imported as a select) |
 | Offres | Ajoutée le, Postulé le, Relancé le, Date prochaine action | Date |
@@ -83,6 +85,12 @@ IF({Statut}="Connecté", "📩 Envoyer le message",
   IF(AND({Statut}="Message envoyé", {Relance prévue le}), IF(IS_AFTER({Relance prévue le}, TODAY()), "", "🔁 Envoyer la relance"), ""))
 ```
 
+**Approches LinkedIn, Ouvrir LinkedIn.** Button. Label `Ouvrir`, action **Open URL**, with this formula:
+
+```
+{Lien du profil}
+```
+
 **Sociétés ciblées, J'ai postulé.** Rollup. Linked field **Offres**, field to roll up **Postulé le**, with this formula:
 
 ```
@@ -97,7 +105,7 @@ IF(LEN(ARRAYJOIN(ARRAYCOMPACT(values), "")) > 0, "✅ Postulé", "")
 IF({Invitations suivies} > 0, ROUND(100 * {Invitations acceptées} / {Invitations suivies}, 0) & " %")
 ```
 
-The screenshots treat 22 December 2026 as today. To see the same alerts, temporarily replace each `TODAY()` with `DATETIME_PARSE("2026-12-22","YYYY-MM-DD")`.
+The screenshots treat 22 December 2026 as today. The demo base applies that date to the sample rows only. To see the same alerts in your own build, temporarily replace each `TODAY()` with `DATETIME_PARSE("2026-12-22","YYYY-MM-DD")`.
 
 ## 5. Build the three pages
 
@@ -105,8 +113,10 @@ Open **Interfaces**, choose to build it yourself, then **Build an interface**. N
 
 1. **Aujourd'hui (Today), Dashboard layout.** Show only records where **Archivée** is unchecked.
    - Three numbers from Offres: roles where Statut is Postulé, roles where Statut is À qualifier, and roles where Alerte suivi is not empty.
-   - A list of Offres sorted by Date prochaine action, with Entreprise, Poste, Statut, Alerte suivi and Prochaine action.
-   - A list of Approches LinkedIn where À faire is not empty, with Personne, Société, Statut, À faire and J'ai postulé ici.
+   - A list of Offres sorted by Date prochaine action, with Entreprise, Poste, Statut, Alerte suivi, Prochaine action, Date prochaine action and Responsable.
+   - Messages and follow-ups: a number and a list of Approches LinkedIn where À faire is not empty, with Personne, Ouvrir LinkedIn, Statut, Message envoyé le, Société, À faire, Message après acceptation, Relance, Poste de la personne and J'ai postulé ici.
+   - LinkedIn pipeline, four numbers: Statut is À inviter; Invité le is this week; Statut is Invité; Statut is Connecté, Message envoyé or Réponse.
+   - Today's invitations: a list of Approches LinkedIn where Statut is À inviter, starred first, with Personne, Ouvrir LinkedIn, Invité le, Statut, Société, Poste de la personne, ★ Prioritaire, Note d'invitation and J'ai postulé ici.
 2. **Parcours des candidatures (Application pipeline), Kanban layout.** Source Offres. Change **Stacking field** to Statut, because Airtable may suggest another one.
 3. **Parcours LinkedIn (LinkedIn pipeline), Kanban layout.** Source Approches LinkedIn, stacking field Statut.
 
@@ -118,7 +128,7 @@ Click **Publish**.
 
 With the date set to 22 December 2026, you should see:
 
-- **Today:** 3 applications in progress, 2 roles to review, 3 follow-up alerts and 2 LinkedIn messages to send.
+- **Today:** 3 applications in progress, 2 roles to review, 3 follow-up alerts and 8 LinkedIn messages to send (4 first messages and 4 follow-ups).
 - **Alerts:** Exemple Logistique has no next action, Exemple Énergie (Responsable partenariats) is overdue and Exemple Data (Account Manager) needs a follow-up.
 - **Documents:** Exemple Data (Business Developer) and Exemple Logistique show À produire.
 - **Companies:** every company shows ✅ Postulé except Exemple Logistique.

@@ -1,43 +1,37 @@
 # Install and use Career Cockpit
 
-You need an Airtable account. No code is required. The sample data is invented, so you can explore first and replace it later.
+Four steps to get it running. Then add the options you want, in any order. You need an Airtable account, and no code.
 
-## Part 1. Install
+## Install
 
-### 1. Copy the base
+1. Open the [demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN) and click **Copy base** at the top. Sign in to Airtable if asked.
+2. Choose your workspace and click **Add base**. Your copy opens on the **Offres** table (roles).
+3. Click **+** at the bottom of the table and add a role you like: company, job title, and **À qualifier** as its **Statut**.
+4. Open **Interfaces**, click **Publish** and confirm. **Aujourd'hui** (Today) opens with your role, and an alert asks you for a next action.
 
-1. Open the [demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN) and click **Copy base** at the top.
-2. Sign in to Airtable if asked, choose your workspace and click **Add base**.
-3. In your copy, open **Interfaces**, then click **Publish** and confirm. This makes the three pages available in your own workspace only: Aujourd'hui (Today), Parcours des candidatures (application pipeline) and Parcours LinkedIn (LinkedIn pipeline).
+**It works.** What you enter stays in your own workspace, separate from the demo. To go back to the tables, click the name at the top left, then **Voir les données** (See data).
 
-Your copy is separate from the demo. What you enter stays in your own workspace.
+The other rows are invented examples. When you no longer need them, delete the rows in Offres, Approches LinkedIn, Sociétés ciblées and Bilan hebdo. Keep the rows in Paramètres and Mon CV, and replace their content.
 
-### 2. Turn on today's date
+## Add what you need
 
-The demo treats 22 December 2026 as today, so that its alerts match the screenshots. Before you use your copy, edit these two formula fields and replace each `DATETIME_PARSE("2026-12-22","YYYY-MM-DD")` with `TODAY()`:
+| Option | What it adds |
+| --- | --- |
+| [A. Targeting and LinkedIn](#option-a-targeting-and-linkedin) | Your criteria, your target companies and the people to contact |
+| [B. Tailored CVs](#option-b-tailor-a-cv-with-chatgpt) | A CV introduction and a cover letter drafted for each role |
+| [C. Automations](#option-c-automations) | Dates and closed roles handled by Airtable |
 
-- **Offres**, field **Alerte suivi**: two places.
-- **Approches LinkedIn**, field **À faire**: one place.
+### Option A. Targeting and LinkedIn
 
-The Today page also shows a line saying that the data is fictional. Edit or delete it when you add your own.
+1. In **Paramètres**, replace each example with your own rule.
+2. In **Sociétés ciblées**, add a company that fits, and choose your **Angle**: Produit (product), Valeurs (values) or Évolution (growth).
+3. On LinkedIn, find the people listed in your **Qui contacter** rule, and add each one to **Approches LinkedIn** with their profile link, **Rôle** and **Société**.
+4. In **Offres**, choose the same company in **Société**. Once you have applied, each contact there shows ✅ Postulé.
 
-### 3. Optional automations
+<details>
+<summary>What each rule in Paramètres decides</summary>
 
-I set up these three in my working bases. Create them in **Automations**, then turn them on. Airtable plans limit the number of runs per month. When I reach that limit, ChatGPT applies the same rules on request.
-
-| Automation | Trigger | Action |
-| --- | --- | --- |
-| Date the application | Offres record matches: Statut is Postulé and Postulé le is empty | Update the record: Postulé le = today's date |
-| Close after four weeks | Every day: find Offres where Statut is Postulé and Postulé le is 28 days ago or more | For each one, Statut = Sans réponse (clos) |
-| Archive closed roles | Offres record matches: Statut is Refus, Sans réponse (clos) or Écartée, and Archivée is unchecked | Archivée = checked |
-
-## Part 2. Set up your search
-
-Explore the samples first. When you are ready, delete the rows in Offres, Approches LinkedIn, Sociétés ciblées and Bilan hebdo. In Paramètres and Mon CV, keep the rows and replace their content.
-
-### 1. Set your targeting
-
-Open **Paramètres** and replace each example with your own rule. This is what you, or your assistant, read before adding anything.
+This is what you, or your assistant, read before adding anything.
 
 | Row in Paramètres | What it decides |
 | --- | --- |
@@ -52,59 +46,20 @@ Open **Paramètres** and replace each example with your own rule. This is what y
 
 A rule applies when its **Statut** is Validé. Leave it on À valider while you are still deciding. These rows guide you and the assistant. They do not change the formulas: the 14 working days after an application are set in the **Relance prévue le** formula in Offres.
 
-### 2. Choose companies, then people
+</details>
 
-1. In **Sociétés ciblées**, add a company that fits your rules. Fill in its product, size and recent news.
-2. Set **Angle**, your reason for being interested: Produit (product), Valeurs (values) or Évolution (growth). It gives your messages a starting point.
-3. In LinkedIn, open the company page, then its people. Search for the job titles in **Qui contacter**, for example “recruitment”, “sales director” or “CEO”.
-4. Add each person to **Approches LinkedIn**. Set **Rôle** to Recrutement, RH, Futur manager, CEO, Fondateur or Pair (peer), and link the company.
+### Option B. Tailor a CV with ChatGPT
 
-### 3. Add your CV
+Airtable shows which roles need documents and stores the result. ChatGPT writes the text.
 
-In **Mon CV**, replace the sample text with the full text of your own CV, with real dates and figures. One version is enough. Add a second if you apply for two kinds of role. Anything missing from this text cannot appear in your drafts.
+1. In **Mon CV**, replace the sample text with the full text of your CV. Anything missing from it cannot appear in your drafts.
+2. In ChatGPT, open **Settings**, then **Apps**, and install **Airtable**. Give it access to your copy only.
+3. In **Offres**, choose a role in **À qualifier** and fill in its **Lien**, **Société** and **CV de référence**. **Documents à produire** shows **À produire**.
+4. Start a chat, select Airtable, and paste the prompt below with the name of your base.
+5. Check every fact in the introduction and the letter, paste the introduction into your CV and export it as a PDF.
+6. Enter the name of the PDF in **CV personnalisé — fichier**. The role leaves the queue. You send the application yourself.
 
-### How the tables are linked
-
-```mermaid
-flowchart LR
-  P["Paramètres<br/>targeting and rules"] -.->|"decides who enters"| S["Sociétés ciblées<br/>companies"]
-  S ---|"Société"| O["Offres<br/>roles"]
-  S ---|"Société"| L["Approches LinkedIn<br/>people"]
-  C["Mon CV<br/>reference CVs"] ---|"CV de référence"| O
-```
-
-You make three links, by choosing a row in the field: **Société** in Offres, **Société** in Approches LinkedIn, and **CV de référence** in Offres. Airtable does the rest. As soon as a role has a date in **Postulé le**, its company shows ✅ Postulé, and so does every contact at that company.
-
-### One company through every table
-
-Follow **Exemple Robotique** in the demo:
-
-1. **Paramètres** asks for companies with AI at the core of their product and 20 to 200 people.
-2. **Sociétés ciblées**: Exemple Robotique makes AI-driven robotic arms and has 80 people. It fits. The angle is Produit.
-3. **Offres**: two roles are linked to it. Responsable grands comptes was sent on 5 December and is at the interview stage. Business Developer, scored 90, is ready to send.
-4. **Mon CV**: the first role uses CV Grands comptes, the second uses CV Prospection. Each introduction only uses facts from its own CV.
-5. **Approches LinkedIn**: Eden (recruitment) has replied, Alix (future manager) has just connected, and Ange is a peer. All three show ✅ Postulé, because of the role sent on 5 December.
-6. **Aujourd'hui**: the page asks you to send Alix their message. The Business Developer application is due on 22 December.
-
-## Part 3. Tailor a CV with ChatGPT
-
-Airtable shows which roles need documents and stores the result. ChatGPT writes the text. Airtable writes nothing by itself.
-
-### 1. Connect ChatGPT, once
-
-1. In ChatGPT, open **Settings**, then **Apps**, and install **Airtable**.
-2. Choose which base it can access. Select only your copy of Career Cockpit.
-
-Airtable says the app works on [all ChatGPT and Airtable plans](https://airtable.com/chatgpt). Claude can do the same work with its own Airtable connector and the same prompt.
-
-### 2. Prepare the role
-
-1. Put the role in **À qualifier**, with its link, its **Société** and its **CV de référence**. **Documents à produire** shows **À produire**.
-2. Many job sites block assistants. If yours does, paste the main tasks from the ad into **Pourquoi / vigilance**.
-
-### 3. Paste the prompt
-
-Start a chat, select Airtable, and paste this. Replace the base name in the first line. The prompt is in French because the base is.
+If the sample roles are still there, the prompt handles them too. It is in French because the base is:
 
 ```text
 Travaille dans ma base Airtable « NOM DE MA BASE ».
@@ -122,30 +77,51 @@ Travaille dans ma base Airtable « NOM DE MA BASE ».
 8. Termine par une courte liste : les offres traitées, et celles à compléter avec la raison.
 ```
 
+<details>
+<summary>Tips, daily run and where the rules come from</summary>
+
+- **Job site blocked?** Many job sites block assistants. Paste the main tasks from the ad into **Pourquoi / vigilance**.
+- **File names.** Save the PDFs in one folder, for example **CV personnalisés**, with your name and the company: `Prénom Nom Exemple Robotique.pdf`. For a second role at the same company, add the job.
+- **Two kinds of role?** Add a second CV to Mon CV.
+- **Try it with the samples.** In a fresh copy, two sample roles show À produire. Exemple Data has its tasks filled in, so it should receive an introduction and a letter. Exemple Logistique has none, so it should stay marked “À compléter”.
+- **Run it every day.** ChatGPT offers [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt). You can use the same prompt there, if your plan lets a task write to Airtable without asking you. Roles that already have an introduction are skipped, so running it twice creates no duplicates.
+- **Plans.** Airtable says the app works on [all ChatGPT and Airtable plans](https://airtable.com/chatgpt). Claude can do the same work with its own Airtable connector and the same prompt.
+
 The trigger, the introduction rules and the way missing information is reported are the ones in my own bases, reworded without private details. My bases hold no written rule for letters, so this one was deduced from the structure of the letters they contain. No sentence was copied. Keeping missing information out of the letter was added for this package.
 
 To change how the introduction or the letter is written, edit **Introduction du CV** or **Lettre de motivation** in Paramètres and the matching line in the prompt.
 
-### 4. Review and finish
+</details>
 
-1. Read the introduction and the letter. Check every fact against your CV, and edit the text.
-2. Paste the introduction at the top of your own CV, in Word, Canva or any other tool, and export it as a PDF.
-3. Save it in one folder, for example **CV personnalisés**, with your name and the company: `Prénom Nom Exemple Robotique.pdf`. For a second role at the same company, add the job.
-4. Enter that same name in **CV personnalisé — fichier**. **À produire** disappears.
-5. Move the role to **À postuler**, then send the application yourself.
+### Option C. Automations
 
-**Try it with the samples.** In a fresh copy, two roles show À produire. Exemple Data has its tasks filled in, so it should receive an introduction and a letter. Exemple Logistique has none, so it should stay marked “À compléter”.
+I set up these three in my working bases. Create them in **Automations**, then turn them on. Airtable plans limit the number of runs per month. When I reach that limit, ChatGPT applies the same rules on request.
 
-**Run it every day.** ChatGPT offers [scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt). You can use the same prompt there, if your plan lets a task write to Airtable without asking you. Roles that already have an introduction are skipped, so running it twice creates no duplicates.
+| Automation | Trigger | Action |
+| --- | --- | --- |
+| Date the application | Offres record matches: Statut is Postulé and Postulé le is empty | Update the record: Postulé le = today's date |
+| Close after four weeks | Every day: find Offres where Statut is Postulé and Postulé le is 28 days ago or more | For each one, Statut = Sans réponse (clos) |
+| Archive closed roles | Offres record matches: Statut is Refus, Sans réponse (clos) or Écartée, and Archivée is unchecked | Archivée = checked |
 
-## Part 4. Use it every day
+## Make it yours
+
+These options are a starting point. It is your base, so add whatever helps you: a table for events or training, a field for salary or commute time, another page, another automation, a second search with its own CV. You can also ask an AI assistant to build it with you. Only the limits of your Airtable, ChatGPT or Claude plan apply.
+
+Before you rename or delete a field, check whether a formula or the prompt uses it.
+
+## Learn more
+
+### Use it every day
+
+<details>
+<summary>When you find a role, apply, contact someone, and each morning and week</summary>
 
 **When you find a role**
 1. Add the company to Sociétés ciblées if it is new.
 2. Add the role to Offres with its link, a score out of 100 and the stage **À qualifier**.
 3. Link its company in **Société** and choose its **CV de référence**.
 4. Write a next action and its date. Without one, the alert appears.
-5. Tailor the CV with [part 3](#part-3-tailor-a-cv-with-chatgpt), then move the role to **À postuler**.
+5. Tailor the CV with [option B](#option-b-tailor-a-cv-with-chatgpt), then move the role to **À postuler**.
 
 **When you apply**
 1. Move the card to **Postulé** and fill in **Postulé le**, unless the automation does it.
@@ -164,22 +140,75 @@ To change how the introduction or the letter is written, edit **Introduction du 
 1. Add one row to Bilan hebdo with your figures, what worked and one change to try.
 2. If the change becomes a rule, add it to Paramètres.
 
-## Working with an AI assistant
+</details>
+
+### How the tables are linked
+
+<details>
+<summary>Diagram and the three links to make</summary>
+
+```mermaid
+flowchart LR
+  P["Paramètres<br/>targeting and rules"] -.->|"decides who enters"| S["Sociétés ciblées<br/>companies"]
+  S ---|"Société"| O["Offres<br/>roles"]
+  S ---|"Société"| L["Approches LinkedIn<br/>people"]
+  C["Mon CV<br/>reference CVs"] ---|"CV de référence"| O
+```
+
+You make three links, by choosing a row in the field: **Société** in Offres, **Société** in Approches LinkedIn, and **CV de référence** in Offres. Airtable does the rest. As soon as a role has a date in **Postulé le**, its company shows ✅ Postulé, and so does every contact at that company.
+
+</details>
+
+### One company through every table
+
+<details>
+<summary>Follow Exemple Robotique from the targeting to the message</summary>
+
+Follow **Exemple Robotique** in the demo:
+
+1. **Paramètres** asks for companies with AI at the core of their product and 20 to 200 people.
+2. **Sociétés ciblées**: Exemple Robotique makes AI-driven robotic arms and has 80 people. It fits. The angle is Produit.
+3. **Offres**: two roles are linked to it. Responsable grands comptes was sent on 5 December and is at the interview stage. Business Developer, scored 90, is ready to send.
+4. **Mon CV**: the first role uses CV Grands comptes, the second uses CV Prospection. Each introduction only uses facts from its own CV.
+5. **Approches LinkedIn**: Eden (recruitment) has replied, Alix (future manager) has just connected, and Ange is a peer. All three show ✅ Postulé, because of the role sent on 5 December.
+6. **Aujourd'hui**: the page asks you to send Alix their message. The Business Developer application is due on 22 December.
+
+</details>
+
+### Dates in the samples
+
+<details>
+<summary>Why the sample alerts do not change</summary>
+
+The sample alerts are calculated as if today were 22 December 2026, so they always match the screenshots. This applies to companies whose name starts with “Exemple ” and to people whose name ends with “ Exemple”. Your own rows use today's date. The counter **Invités cette semaine** always follows the real week.
+
+</details>
+
+### Working with an AI assistant
+
+<details>
+<summary>What it can do, and what stays with you</summary>
 
 The base works without one. The assistant that tailors CVs can also draft LinkedIn messages: give it access to this base only, and ask it to read Paramètres and Mon CV first. Review every draft and send it yourself. My own scheduled research is not part of this package.
 
-## Build it yourself
+</details>
+
+### Build it yourself
 
 To rebuild the base from the CSV files, follow the [manual steps](examples/README.md).
 
-## What was tested
+### What was tested
+
+<details>
+<summary>Tested and not tested</summary>
 
 On 22 December 2026, by Claude, on the French version of Airtable in Chrome.
 
 **Tested**
 - The copy link. The six tables, the sample rows, the links, the formulas and the three pages arrived in the copy. The copy was made from the account that owns the demo. Publishing the pages took one click and one confirmation.
-- The two formulas changed to `TODAY()` in that copy.
-- A new company, role and contact, followed from “À produire” to the follow-up alert. The role left the document queue once its file name was entered, the contact showed ✅ Postulé, and the Today page updated its figures. The records and formulas were changed through the Airtable connector.
+- The four installation steps, in a fresh copy, on screen. The role was added after the interface was published, not before. The new role appeared on the Today page with its alert.
+- Option A in that copy, from step 2, and the queue of option B, through the Airtable connector. A row of my own used today's date, while the samples kept theirs.
+- A new company, role and contact, followed from “À produire” to the follow-up alert. The role left the document queue once its file name was entered, the contact showed ✅ Postulé, and the Today page updated its figures. These records were changed through the Airtable connector.
 - The steps of the CV prompt, followed by Claude through its Airtable connector. Exemple Data received an introduction and a letter using only facts from the linked CV. Exemple Logistique was marked “À compléter”.
 
 **Not tested**
@@ -187,3 +216,5 @@ On 22 December 2026, by Claude, on the French version of Airtable in Chrome.
 - This version of the prompt inside ChatGPT, and as a ChatGPT scheduled task.
 - The optional automations. They are described from my working bases and are not in the demo.
 - Other languages, browsers and Airtable plans.
+
+</details>
