@@ -1,12 +1,14 @@
 # Career Cockpit
 
-An Airtable workspace that runs a job search from the first look at a role to the final answer. It connects three things I was tracking separately: job openings, LinkedIn outreach and application materials.
+An Airtable workspace that runs a job search from the first look at a role to the final answer. It connects job openings, target companies, LinkedIn outreach and a tailored CV for each role.
 
 **Everything shown here is invented.** Companies, people, dates and messages come from a demo base built for this page. My real data stays private.
 
 > **En français.** Career Cockpit est un outil Airtable qui pilote une recherche d'emploi, de l'offre repérée à la réponse finale.
 > - **Offres** : 9 étapes, un score d'intérêt et une prochaine action pour chaque offre.
+> - **CV personnalisés** : Airtable signale l'offre à traiter, ChatGPT rédige l'introduction du CV et la lettre à partir de votre vrai CV, vous relisez.
 > - **LinkedIn** : invitations, messages et relances, reliés aux sociétés ciblées.
+> - **Ciblage** : secteur, postes, zone, taille des sociétés et personnes à contacter, réglés dans une seule table.
 > - **Alertes** : action en retard, relance due, offre sans prochaine action.
 > - **IA** : elle recherche et prépare les textes. Je relis, je corrige et j'envoie.
 > - **Bilan** : les chiffres de la semaine et ce qu'il faut ajuster.
@@ -16,6 +18,18 @@ An Airtable workspace that runs a job search from the first look at a role to th
 ## What it looks like
 
 The interface is in French because I use it in French. See the [glossary](#glossary).
+
+**Roles (Offres).** The core of the tool. Each role has its stage, score, next action, alert, reference CV and tailored documents.
+
+![Table of 19 roles with stage, score, next action, alert, reference CV, tailored introduction and CV file](assets/offers-table.png)
+
+**LinkedIn outreach (Approches LinkedIn).** Recruiters, HR, future managers, CEOs and peers, each linked to a target company.
+
+![Table of 16 LinkedIn contacts with job title, role, company, stage, messages and dates](assets/linkedin-table.png)
+
+**My CV (Mon CV).** The reference CVs, and the roles that use each one. They are the only source of facts for the drafts.
+
+![Two invented reference CVs with the roles linked to them, and the full text of one](assets/my-cv.png)
 
 **Today.** Open applications, roles to review and everything that needs attention.
 
@@ -31,10 +45,34 @@ The interface is in French because I use it in French. See the [glossary](#gloss
 
 ![LinkedIn board from To invite to Follow-up sent](assets/linkedin-pipeline.png)
 
+## A tailored CV for every role
+
+Airtable keeps the queue, ChatGPT writes, and I decide.
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| 1 | Airtable | A role in À qualifier with no CV file shows **À produire** (to produce). |
+| 2 | ChatGPT | It reads the ad, the linked company, the linked reference CV and the writing rules. |
+| 3 | ChatGPT | It writes a short CV introduction and a cover letter into the role. If something is missing, it says what. |
+| 4 | Me | I check every fact, edit the text and export the CV as a PDF. |
+| 5 | Airtable | Once the PDF name is entered, the role leaves the queue. |
+
+The rule that matters: **only facts from the reference CV, never an invented one.** In this example, the “12 new clients” in the introduction come from the CV shown above.
+
+![A role with its tailored introduction, linked reference CV, cover letter and document status](assets/tailored-cv.png)
+
+One PDF per role, named after the candidate and the company. The same name goes into Airtable, so each role points to the CV that was sent.
+
+![Folder named CV personnalisés with 14 PDFs, one per role](assets/tailored-cv-folder.png)
+
+*Illustration made for this page, with the invented names of the demo. It is not a screenshot of my files.*
+
+The [guide](GUIDE.md#part-3-tailor-a-cv-with-chatgpt) has the prompt to paste and the steps to reproduce it. In my own setup, a scheduled program on my Mac also places the introduction in my CV layout and saves the PDF. It is tied to my files, so it is not included. Here, you paste the introduction into your own CV.
+
 ## How a role moves through it
 
 1. **Spotted.** A role arrives with its link and fit score. With no next action, it raises an alert.
-2. **Prepared.** A tailored CV is drafted from my reference CV, then I edit it. Its file name is kept with the role.
+2. **Prepared.** A tailored introduction and letter are drafted from the reference CV, then I edit them. The CV file name is kept with the role.
 3. **Applied.** A follow-up date is set 14 working days later.
 4. **Contacted.** People at the same company are linked, so an application and a conversation can move together.
 5. **Followed up.** When a date is reached, the role or contact appears on the Today page.
@@ -46,13 +84,16 @@ In my working bases, Airtable automations date an application when it is marked 
 
 | Table | Purpose | Linked to |
 | --- | --- | --- |
-| Offres | Role, stage, score, next action, follow-up and CV | Sociétés ciblées |
+| Offres | Role, stage, score, next action, follow-up and tailored documents | Sociétés ciblées, Mon CV |
 | Approches LinkedIn | Contact, stage, dates and drafts | Sociétés ciblées |
 | Sociétés ciblées | Product, size, news and reason for interest | Offres, Approches LinkedIn |
+| Mon CV | Reference CVs, the only source of facts | Offres |
 | Bilan hebdo | Weekly applications, replies, interviews and acceptance rate | |
-| Paramètres | Search criteria and writing rules the assistants read | |
+| Paramètres | Targeting: sector, roles, company size, who to contact, and writing rules | Read by the assistants |
 
-Target companies sit in the middle. This is what lets a contact show “already applied” without typing it twice. My working bases also hold a reference CV, the only source of facts for tailored documents.
+Target companies sit in the middle. This is what lets a contact show “already applied” without typing it twice. The guide explains [how to set your targeting](GUIDE.md#part-2-set-up-your-search) and follows [one company through every table](GUIDE.md#one-company-through-every-table).
+
+My working bases keep one reference CV per search. The demo holds two, to show how a role picks the right one.
 
 ## Who does what
 
@@ -73,20 +114,23 @@ I have used it since December 2026 for two searches: AI and tech sales, and crea
 
 ## Install and use it
 
-**[Open the demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)** to explore it, or click **Copy base** there to get your own copy with its three pages. The [guide](GUIDE.md) covers setup and daily use.
+**[Open the demo base](https://airtable.com/appVlHhfNEt7aX3hj/shry6weCTUz3QVvnN)** to explore it, or click **Copy base** there to get your own copy with its three pages. The [guide](GUIDE.md) covers setup, targeting, tailored CVs and daily use.
 
 ## Glossary
 
 | French | English |
 | --- | --- |
 | Offres, Approches LinkedIn, Sociétés ciblées | Roles, LinkedIn outreach, Target companies |
-| Bilan hebdo, Paramètres | Weekly review, Settings |
+| Mon CV, Bilan hebdo, Paramètres | My CV, Weekly review, Settings |
 | Société or Entreprise, Poste, Statut | Company, Role, Stage |
 | Prochaine action, Date prochaine action | Next action, Next action date |
 | Postulé le, Relance prévue le, Relancé le | Applied on, Follow-up due on, Followed up on |
 | Alerte suivi, À faire | Follow-up alert, To do |
 | Sans prochaine action, Action en retard, Relance due | No next action, Action overdue, Follow-up due |
 | J'ai postulé ici | I have applied here |
+| CV de référence, Intro CV personnalisée | Reference CV, Tailored CV introduction |
+| Lettre de motivation, CV personnalisé — fichier | Cover letter, Tailored CV file name |
+| Documents à produire, Suivi des documents | Documents to produce, Document status |
 
 **Application stages:** À qualifier (to review), À postuler (to apply), Postulé (applied), Entretien en cours (interviewing), Proposition (offer), Embauché (hired), Refus (rejected), Sans réponse (clos) (closed, no reply), Écartée (dismissed).
 

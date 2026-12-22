@@ -1,14 +1,70 @@
-Entreprise,Poste,Société,Lien,Statut,Score,Ajoutée le,Postulé le,Relancé le,Prochaine action,Date prochaine action,CV personnalisé — fichier,Archivée
-Exemple Data,Business Developer,Exemple Data,https://example.com/offres/1,À qualifier,82,2026-12-22,,,Rédiger l'intro du CV,2026-12-23,,
-Exemple Logistique,Account Executive,Exemple Logistique,https://example.com/offres/2,À qualifier,64,2026-12-21,,,,,,
-Exemple Robotique,Business Developer,Exemple Robotique,https://example.com/offres/3,À postuler,90,2026-12-19,,,Relire le CV et envoyer la candidature,2026-12-22,CV - Exemple Robotique.pdf,
-Exemple Énergie,Responsable partenariats,Exemple Énergie,https://example.com/offres/4,À postuler,77,2026-12-15,,,Envoyer la candidature,2026-12-20,CV - Exemple Énergie.pdf,
-Exemple Formation,Account Executive,Exemple Formation,https://example.com/offres/5,Postulé,80,2026-12-11,2026-12-14,,Attendre la réponse,2027-01-04,CV - Exemple Formation.pdf,
-Exemple Data,Account Manager,Exemple Data,https://example.com/offres/6,Postulé,75,2026-12-01,2026-12-02,,Envoyer la relance,2026-12-22,CV - Exemple Data.pdf,
-Exemple Mobilité,Business Developer,Exemple Mobilité,https://example.com/offres/7,Postulé,71,2026-11-27,2026-11-30,2026-12-21,Attendre le retour après relance,2026-12-28,CV - Exemple Mobilité.pdf,
-Exemple Robotique,Responsable grands comptes,Exemple Robotique,https://example.com/offres/8,Entretien en cours,88,2026-12-03,2026-12-05,,Préparer le premier entretien,2026-12-23,CV - Exemple Robotique GC.pdf,
-Exemple Énergie,Business Developer,Exemple Énergie,https://example.com/offres/9,Proposition,86,2026-11-24,2026-11-26,,Comparer la proposition et répondre,2026-12-24,CV - Exemple Énergie BD.pdf,
-Exemple Formation,Responsable commercial,Exemple Formation,https://example.com/offres/10,Embauché,92,2026-11-16,2026-11-18,,Préparer la prise de poste,,CV - Exemple Formation RC.pdf,
-Exemple Studio,Account Executive,Exemple Studio,https://example.com/offres/11,Refus,60,2026-12-04,2026-12-07,,,,,checked
-Exemple Studio,Business Developer,Exemple Studio,https://example.com/offres/12,Sans réponse (clos),66,2026-11-18,2026-11-20,,,,,checked
-Exemple Data,Directeur régional,Exemple Data,https://example.com/offres/13,Écartée,35,2026-12-10,,,,,,checked
+Entreprise,Poste,Société,Lien,Statut,Statut de l'annonce,Source,Score,Ajoutée le,Postulé le,Relancé le,Responsable,Prochaine action,Date prochaine action,Pourquoi / vigilance,CV de référence,Intro CV personnalisée,Lettre de motivation,Suivi des documents,CV personnalisé — fichier,Message de relance,Archivée
+Exemple Data,Business Developer,Exemple Data,https://example.com/offres/1,À qualifier,Ouverte,LinkedIn,82,2026-12-22,,,Assistant IA,Rédiger l'intro du CV,2026-12-23,"Produit proche des critères. Vérifier le secteur géographique.
+
+Missions : prospecter des PME, présenter la recherche dans les documents internes, mener la vente jusqu'à la signature.",CV Prospection,,,,,,
+Exemple Logistique,Account Executive,Exemple Logistique,https://example.com/offres/2,À qualifier,À vérifier,Site d'emploi,64,2026-12-21,,,Moi,,,Annonce à confirmer avant de postuler.,CV Prospection,,,À compléter : les missions de l'annonce,,,
+Exemple Robotique,Business Developer,Exemple Robotique,https://example.com/offres/3,À postuler,Ouverte,Site employeur,90,2026-12-19,,,Moi,Relire le CV et envoyer la candidature,2026-12-22,Produit très proche des critères.,CV Prospection,"Commercial B2B, je prospecte des PME par téléphone et sur LinkedIn et je mène la vente jusqu'à la signature. En 2025, j'ai signé 12 nouveaux clients. Je veux maintenant aider des ateliers à adopter les bras robotisés d'Exemple Robotique, en partant de leurs gestes quotidiens.","Bonjour,
+
+Vos bras robotisés s'adressent à des ateliers qui ont peu de temps pour changer leurs habitudes. C'est ce type de vente que j'aime : comprendre le travail avant de présenter l'outil.
+
+Chez Exemple Logiciels, j'ai obtenu 15 rendez-vous par mois et signé 12 nouveaux clients en 2025, du premier appel à la signature.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Robotique.pdf,,
+Exemple Énergie,Responsable partenariats,Exemple Énergie,https://example.com/offres/4,À postuler,Ouverte,LinkedIn,77,2026-12-15,,,Moi,Envoyer la candidature,2026-12-20,"Partenariats à construire, télétravail possible.",CV Grands comptes,"Commercial B2B, je développe des réseaux de partenaires et j'ai signé 3 accords avec des revendeurs en 2025. J'aime construire une relation utile aux deux parties. Je souhaite aider Exemple Énergie à faire connaître son suivi des bâtiments auprès de nouveaux partenaires.","Bonjour,
+
+Votre outil aide les bâtiments à consommer moins. Des partenaires proches des gestionnaires peuvent le faire connaître plus vite.
+
+En 2025, j'ai signé 3 partenariats avec des revendeurs et suivi 30 clients. J'aimerais mettre cette méthode au service d'Exemple Énergie.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Énergie.pdf,,
+Exemple Formation,Account Executive,Exemple Formation,https://example.com/offres/5,Postulé,Ouverte,Site d'emploi,80,2026-12-11,2026-12-14,,Moi,Attendre la réponse,2027-01-04,"Cycle de vente court, équipe en croissance.",CV Prospection,"Commercial B2B, je conduis des ventes complètes auprès de PME, du premier appel à la signature. Mon expérience en boutique m'a appris à écouter avant de conseiller. Je veux aider les clients d'Exemple Formation à choisir des parcours adaptés à leurs équipes.","Bonjour,
+
+Vos parcours s'adaptent à chaque salarié. Pour les vendre, il faut d'abord comprendre l'équipe qui va les suivre.
+
+J'ai signé 12 nouveaux clients en 2025 en menant chaque vente du premier appel à la signature.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Formation.pdf,,
+Exemple Data,Account Manager,Exemple Data,https://example.com/offres/6,Postulé,Ouverte,LinkedIn,75,2026-12-01,2026-12-02,,Moi,Envoyer la relance,2026-12-22,"Portefeuille existant, peu de prospection.",CV Grands comptes,"Commercial B2B, je suis 30 clients et je développe leurs usages dans la durée. J'avance avec les équipes métier comme avec l'informatique. Je souhaite accompagner les clients d'Exemple Data pour que chaque équipe retrouve ses documents plus vite.","Bonjour,
+
+Retrouver un document fait perdre du temps à toutes les équipes. Votre outil règle un problème que chacun comprend.
+
+Je suis 30 clients, dont 4 grands comptes, et je sais faire avancer un projet avec le métier et l'informatique.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Data.pdf,"Bonjour, je me permets de revenir vers vous au sujet de ma candidature. Le poste m'intéresse toujours et je reste disponible pour échanger. (texte d'exemple)",
+Exemple Mobilité,Business Developer,Exemple Mobilité,https://example.com/offres/7,Postulé,Ouverte,Site employeur,71,2026-11-27,2026-11-30,2026-12-21,Moi,Attendre le retour après relance,2026-12-28,Anglais courant demandé.,CV Prospection,"Commercial B2B à l'aise en anglais, j'ouvre des comptes par téléphone et sur LinkedIn, avec 15 rendez-vous par mois. Je veux aider Exemple Mobilité à présenter ses prévisions de flotte à de nouveaux clients en Europe.","Bonjour,
+
+Votre extension en Europe demande d'ouvrir des comptes et d'expliquer simplement ce que la prévision change pour une flotte.
+
+J'obtiens 15 rendez-vous par mois par téléphone et sur LinkedIn, et je travaille en français comme en anglais.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Mobilité.pdf,"Bonjour, je reviens vers vous au sujet de ma candidature. Je serais ravi d'en parler avec vous. (texte d'exemple)",
+Exemple Robotique,Responsable grands comptes,Exemple Robotique,https://example.com/offres/8,Entretien en cours,Ouverte,LinkedIn,88,2026-12-03,2026-12-05,,Moi,Préparer le premier entretien,2026-12-23,"Ventes longues, plusieurs décideurs.",CV Grands comptes,"Commercial B2B, je mène des ventes de six mois avec les achats, le métier et l'informatique, et je suis 4 grands comptes. Je souhaite aider les groupes industriels à déployer les bras robotisés d'Exemple Robotique, site après site.","Bonjour,
+
+Équiper un groupe industriel demande de convaincre plusieurs personnes, à des moments différents.
+
+Je mène des ventes de six mois avec les achats, le métier et l'informatique, et je suis 4 grands comptes.
+
+Je serais ravi d'en parler avec vous.
+
+Prénom Nom","Prêt : introduction, lettre et PDF",Prénom Nom Exemple Robotique GC.pdf,,
+Exemple Énergie,Business Developer,Exemple Énergie,https://example.com/offres/9,Proposition,Fermée,Cabinet,86,2026-11-24,2026-11-26,,Moi,Comparer la proposition et répondre,2026-12-24,Bonne offre. Vérifier la part variable.,CV Prospection,"Commercial B2B, j'ai signé 12 nouveaux clients en 2025, du premier appel à la signature. J'aime vendre un outil dont le client voit vite l'effet. Je veux aider des gestionnaires de bâtiments à réduire leur consommation avec Exemple Énergie.",,Prêt : introduction et PDF,Prénom Nom Exemple Énergie BD.pdf,,
+Exemple Formation,Responsable commercial,Exemple Formation,https://example.com/offres/10,Embauché,Fermée,LinkedIn,92,2026-11-16,2026-11-18,,Moi,Préparer la prise de poste,,"Dernier stade du parcours, montré à titre d'exemple.",CV Grands comptes,"Commercial B2B, je suis 30 clients et je développe des partenariats. Mon expérience de la vente en équipe m'aide à transmettre des méthodes simples. Je souhaite accompagner la croissance commerciale d'Exemple Formation.",,Prêt : introduction et PDF,Prénom Nom Exemple Formation RC.pdf,,
+Exemple Studio,Account Executive,Exemple Studio,https://example.com/offres/11,Refus,Fermée,Site d'emploi,60,2026-12-04,2026-12-07,,Moi,,,Profil plus technique recherché.,CV Prospection,"Commercial B2B, je pars du besoin du client avant de présenter un outil, une habitude prise en boutique. J'ai signé 12 nouveaux clients en 2025. Je veux aider des marques à créer leurs images plus vite avec Exemple Studio.",,Prêt : introduction et PDF,Prénom Nom Exemple Studio.pdf,,checked
+Exemple Studio,Business Developer,Exemple Studio,https://example.com/offres/12,Sans réponse (clos),À vérifier,LinkedIn,66,2026-11-18,2026-11-20,,Moi,,,Clôturée après 4 semaines sans réponse.,CV Prospection,"Commercial B2B, je prospecte des PME et j'obtiens 15 rendez-vous par mois. Je souhaite faire découvrir Exemple Studio à des marques qui produisent beaucoup d'images avec de petites équipes.",,Prêt : introduction et PDF,Prénom Nom Exemple Studio BD.pdf,,checked
+Exemple Data,Directeur régional,Exemple Data,https://example.com/offres/13,Écartée,Ouverte,Site d'emploi,35,2026-12-10,,,Assistant IA,,,Hors critères : expérience demandée trop éloignée.,,,,,,,checked
+Exemple Santé,Business Developer,Exemple Santé,https://example.com/offres/14,Refus,Fermée,LinkedIn,72,2026-11-19,2026-11-21,,Moi,,,Expérience du secteur demandée.,CV Prospection,"Commercial B2B, je prends le temps de comprendre un métier avant de proposer une solution. J'ai signé 12 nouveaux clients en 2025. Je veux aider des équipes de soin à gagner du temps sur leurs plannings avec Exemple Santé.",,Prêt : introduction et PDF,Prénom Nom Exemple Santé.pdf,,checked
+Exemple Finance,Account Executive,Exemple Finance,https://example.com/offres/15,Refus,Fermée,Site employeur,68,2026-11-25,2026-11-27,,Moi,,,Poste pourvu en interne.,CV Prospection,"Commercial B2B auprès de PME, je conduis la vente du premier appel à la signature. Je souhaite aider des équipes financières à contrôler leurs factures plus simplement avec Exemple Finance.",,Prêt : introduction et PDF,Prénom Nom Exemple Finance.pdf,,checked
+Exemple Voyage,Business Developer,Exemple Voyage,https://example.com/offres/16,Sans réponse (clos),Fermée,LinkedIn,63,2026-11-12,2026-11-14,,Moi,,,Clôturée après 4 semaines sans réponse.,CV Prospection,"Commercial B2B, je prospecte par téléphone et sur LinkedIn et j'obtiens 15 rendez-vous par mois. Je veux présenter Exemple Voyage à des PME qui organisent encore leurs déplacements à la main.",,Prêt : introduction et PDF,Prénom Nom Exemple Voyage.pdf,,checked
+Exemple Voyage,Key Account Manager,Exemple Voyage,https://example.com/offres/17,Sans réponse (clos),À vérifier,Cabinet,70,2026-11-10,2026-11-12,,Moi,,,Clôturée après 4 semaines sans réponse.,CV Grands comptes,"Commercial B2B, je suis 4 grands comptes et je mène des ventes avec plusieurs décideurs. Je souhaite aider les entreprises clientes d'Exemple Voyage à étendre l'outil à toutes leurs équipes.",,Prêt : introduction et PDF,Prénom Nom Exemple Voyage KAM.pdf,,checked
+Exemple Finance,Customer Success Manager,Exemple Finance,https://example.com/offres/18,Écartée,Ouverte,Site d'emploi,48,2026-12-08,,,Assistant IA,,,Peu de prospection dans le poste.,,,,,,,checked
+Exemple Santé,Responsable de secteur,Exemple Santé,https://example.com/offres/19,Écartée,Ouverte,Site d'emploi,42,2026-12-12,,,Assistant IA,,,"Déplacements quotidiens, hors critères.",,,,,,,checked

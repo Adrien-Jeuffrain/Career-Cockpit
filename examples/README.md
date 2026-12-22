@@ -2,17 +2,18 @@
 
 Copying the [demo base](../GUIDE.md) is faster. Use these steps to rebuild it yourself.
 
-## 1. Import the five tables
+## 1. Import the six tables
 
-Download the five CSV files from this folder. Create an empty base in Airtable, then import them in this order. For each one, click **+ Add or import**, choose **CSV file**, upload the file, select **Create a new table** and import. Airtable calls it "Imported table", so rename it as shown.
+Download the six CSV files from this folder. Create an empty base in Airtable, then import them in this order. For each one, click **+ Add or import**, choose **CSV file**, upload the file, select **Create a new table** and import. Airtable calls it "Imported table", so rename it as shown.
 
 | Order | File | Name the table |
 | --- | --- | --- |
 | 1 | [societes-ciblees.csv](societes-ciblees.csv) | Sociétés ciblées |
-| 2 | [offres.csv](offres.csv) | Offres |
-| 3 | [approches-linkedin.csv](approches-linkedin.csv) | Approches LinkedIn |
-| 4 | [bilan-hebdo.csv](bilan-hebdo.csv) | Bilan hebdo |
-| 5 | [parametres.csv](parametres.csv) | Paramètres |
+| 2 | [mon-cv.csv](mon-cv.csv) | Mon CV |
+| 3 | [offres.csv](offres.csv) | Offres |
+| 4 | [approches-linkedin.csv](approches-linkedin.csv) | Approches LinkedIn |
+| 5 | [bilan-hebdo.csv](bilan-hebdo.csv) | Bilan hebdo |
+| 6 | [parametres.csv](parametres.csv) | Paramètres |
 
 Delete the empty table that came with the new base.
 
@@ -22,12 +23,15 @@ Airtable guesses the types during the import and gets some wrong. Double-click a
 
 | Table | Field | Type |
 | --- | --- | --- |
-| Offres | Statut | Single select |
+| Offres | Statut, Statut de l'annonce, Source, Responsable | Single select |
 | Offres | Score | Number |
 | Offres | Lien | URL |
 | Offres | Archivée | Checkbox (imported as a select) |
 | Offres | Poste | Single line text (imported as a select) |
 | Offres | Ajoutée le, Postulé le, Relancé le, Date prochaine action | Date |
+| Offres | Pourquoi / vigilance, Intro CV personnalisée, Lettre de motivation, Suivi des documents, Message de relance | Long text |
+| Mon CV | Texte du CV | Long text |
+| Mon CV | Mis à jour le | Date |
 | Approches LinkedIn | Statut, Rôle | Single select (Statut is imported as text) |
 | Approches LinkedIn | Invité le, Connecté le, Message envoyé le, Relance prévue le | Date |
 | Sociétés ciblées | Angle, Statut | Single select |
@@ -41,10 +45,11 @@ In **Approches LinkedIn**, open **Statut** again and drag the options into this 
 
 1. In **Offres**, double-click **Société**, open the type list, type `Soci` and choose the link to **Sociétés ciblées**. Save and confirm.
 2. In **Approches LinkedIn**, do the same with **Société**.
+3. In **Offres**, do the same with **CV de référence**, and choose the link to **Mon CV**.
 
 If Airtable offers to add lookup fields, cancel. You will add the only one you need in the next step.
 
-Airtable matches the names and adds the reverse links in Sociétés ciblées. Rename them **Offres** and **Approches LinkedIn** if needed.
+Airtable matches the names and adds the reverse links. In Sociétés ciblées, rename them **Offres** and **Approches LinkedIn** if needed. In Mon CV, rename it **Offres**.
 
 ## 4. Add the calculated fields
 
@@ -54,6 +59,12 @@ Add them in this order, because some depend on earlier ones. Copy names and acce
 
 ```
 IF(AND({Statut}="Postulé", {Postulé le}, {Relancé le}=BLANK()), WORKDAY({Postulé le}, 14))
+```
+
+**Offres, Documents à produire.** Formula. The queue for tailored CVs.
+
+```
+IF(AND({Statut}="À qualifier", NOT({Archivée}), {CV personnalisé — fichier}=BLANK()), "À produire")
 ```
 
 **Offres, Alerte suivi.** Formula. Flags a role with no next action, an overdue action or a follow-up due.
@@ -109,21 +120,23 @@ With the date set to 22 December 2026, you should see:
 
 - **Today:** 3 applications in progress, 2 roles to review, 3 follow-up alerts and 2 LinkedIn messages to send.
 - **Alerts:** Exemple Logistique has no next action, Exemple Énergie (Responsable partenariats) is overdue and Exemple Data (Account Manager) needs a follow-up.
+- **Documents:** Exemple Data (Business Developer) and Exemple Logistique show À produire.
 - **Companies:** every company shows ✅ Postulé except Exemple Logistique.
 
 Put `TODAY()` back in the formulas afterwards.
 
 ## What was tested
 
-On 22 December 2026, Claude followed these steps in a new, empty Airtable base, on the French version of Airtable in Chrome.
+On 22 December 2026, Claude followed these steps in a new, empty Airtable base, on the French version of Airtable in Chrome. That test used an earlier set of files. Mon CV, the document fields and more sample rows were added afterwards.
 
 **Tested**
-- The five CSV imports, on screen. All rows arrived.
+- The five CSV imports of the earlier set, on screen. All rows arrived.
 - Changing Société to a link in both tables, Statut (LinkedIn) to a select and Archivée to a checkbox, on screen. No sample value was lost.
-- All six calculated fields, added through the Airtable connector with the formulas above. The alerts, messages to send, company status and acceptance rates match step 6, with the fixed date and with `TODAY()`.
+- Six of the seven calculated fields, added through the Airtable connector with the formulas above. The alerts, messages to send, company status and acceptance rates match step 6, with the fixed date and with `TODAY()`.
 - The application board, on screen, as far as the draft page before **Publish**.
 
 **Not tested click by click**
+- Importing mon-cv.csv and the current version of the other files, and linking CV de référence. Documents à produire uses the same formula as the demo base, where it works.
 - The Today page and the LinkedIn board. The same pages exist and work in the demo base, where Claude built them through the connector.
 - Changing Poste, Lien and Taille et stade, and reordering the LinkedIn stages.
 - Other languages, browsers and Airtable plans.
